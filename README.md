@@ -1,4 +1,6 @@
-I saw this on reddit and could not resist.
+Forked from: https://github.com/alexjamesbilodeau/linux
+
+I saw this on <a href="https://old.reddit.com/r/linuxmint/comments/1qj207a/a_gentle_linux_intro_for_curious_people/" target="_blank">reddit</a> and could not resist.
 
 Only the application I wrote falls under the Unlicense.
 
